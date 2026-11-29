@@ -1,0 +1,104 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html><head><meta content="text/html; charset=ISO-8859-1" http-equiv="content-type"><title>DIY research creation - Herbal Biohacking</title></head><body>
+<h5>Herbal Biohacking - a How To guide.</h5>
+
+<h2><small><small>Find new herbs for any condition <small><small>(some of my findings considers seniors on various classes of medications) </small></small></small></small><br>
+</h2>
+
+
+1. use an advanced herb-finding query to collect abstracts from NIH (ie. Rheumatoid Arthritis)  : <a href="https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Tinnitus%22%29+AND+%28%28%22Antineoplastic+Agents%22%5Bpa%5D+OR+Antioxidants%5Bpa%5D+OR+%22Enzyme+Inhibitors%22%5Bpa%5D+OR+%22antineoplastic+agents+phytogenic%22%5Bpa%5D%29+OR+%28Plants%2C+Medicinal%5Bmh%5D+OR+Phytotherapy%5Bmh%5D+OR+Flavonoids%5Bmh%5D+OR+Terpenes%5Bmh%5D+OR+Alkaloids%5Bmh%5D+OR+%22Plant+Preparations%22%5Bmh%5D+OR+%28+%22Organic+Chemicals%2Fagonists%22%5BMesh%5D+OR+%22Organic+Chemicals%2Fanalysis%22%5BMesh%5D+OR+%22Organic+Chemicals%2Fantagonists+and+inhibitors%22%5BMesh%5D+OR+%22Organic+Chemicals%2Fimmunology%22%5BMesh%5D+OR+%22Organic+Chemicals%2Fpharmacology%22%5BMesh%5D+OR+%22Organic+Chemicals%2Ftherapeutic+use%22%5BMesh%5D+OR+%22Gemmotherapy%22+OR+Caffeic+OR+Carnosic+OR+Chlorogenic+OR+%22trans-p-coumaric%22+OR+Ellagic+OR+Ferulic+OR+Gallic+OR+Salicylic+OR+Apigenin+OR+Catechin+OR+Chrysin+OR+Hyperoside+OR+Kaempferol+OR+Luteolin+OR+Naringenin+OR+Quercetin+OR+Quercitrin+OR+Rutoside+OR+Vitexin+OR+Carnosol+OR+Arbutoside+OR+Alkaloid+%29%29%29">("Rheumatoid
+Arthritis") AND ((Antineoplastic Agents[pa] OR Antioxidants[pa] OR
+"Enzyme Inhibitors"[pa] OR "antineoplastic agents phytogenic"[pa]) OR
+(Plants, Medicinal[mh] OR Phytotherapy[mh] OR Flavonoids[mh] OR
+Terpenes[mh] OR Alkaloids[mh] OR Plant Preparations[mh] OR ( "Organic
+Chemicals/agonists"[Mesh] OR "Organic Chemicals/analysis"[Mesh] OR
+"Organic Chemicals/antagonists and inhibitors"[Mesh] OR "Organic
+Chemicals/immunology"[Mesh] OR "Organic Chemicals/pharmacology"[Mesh]
+OR "Organic Chemicals/therapeutic use"[Mesh]OR Rid-GTE OR Caffeic OR
+Carnosic OR Chlorogenic OR trans-p-coumaric OR Ellagic OR Ferulic OR
+Gallic OR Salicylic OR Apigenin OR Catechin OR Chrysin OR Hyperoside OR
+Kaempferol OR Luteolin OR Naringenin OR Quercetin OR Quercitrin OR
+Rutoside OR Vitexin OR Carnosol OR Arbutoside )))</a><br>
+<span style="font-style: italic;">(1.5 Optional method</span><br style="font-style: italic;">
+<span style="font-style: italic;">
+Gather all results from google search using a addon the automatically
+scrolls google search results (like endless google) and a chrome
+extention called "simple mass downloader")</span><br style="font-style: italic;">
+
+<img style="font-style: italic;" src="file:///C:/AppData/Local/Temp/moz-screenshot-1.jpg" alt=""><br>
+
+2. Export results by clicking "Send to" and export in PUBMED format (for ~150 word summary).<br>
+
+<img style="width: 945px; height: 462px;" src="file:///C:/gregs_Stuff/Los_Angeles_Harbor_Handyman/Los_Angeles_Harbor_Handyman/ai_to_google/pubmed.png" alt="pubmed.png"><br>
+
+3. rename file to include an extenstion of txt.&nbsp;&nbsp;&nbsp; (ie.&nbsp; exported_abstracts.txt)<br>
+<span style="font-style: italic;">(3a. optional)&nbsp;
+For Pubmed abstract file: Chop big export files into smaller pieces for
+some AI's like NotebookLM with Gsplit https://www.gdgsoft.com/gsplit</span><br>
+<span style="font-style: italic;">(3b. optional)&nbsp; For Google search downloads (instructions for filtering too many results): Lets sort the entire list of
+downloaded files by number of times a keyword appear in the files
+verbiage.&nbsp; This will allow us to filter out irrelivant studies and
+webpages in which the keyword only appears a limited number of
+times.&nbsp; Use voidtools file manager and the query shown below to
+activate content indexing and there, define the folders and files to
+index in the settings.&nbsp; Once done, back in the program, enter the
+below as a single line as seen in image.&nbsp; Then, to sort the new
+column you've created, click on its descriptive text at the top of the
+column.&nbsp; Select files and drag and drop into NotepadLM or similar
+AI.</span><br style="font-style: italic;">
+<span style="font-style: italic;">
+STRINGCOUNT($content:,"telomere")&gt;2&nbsp; add-column:a
+a-label:="Word Count" a:=STRINGCOUNT($content:,"telomere")
+sort:a-descending add-column:b b-label:="Word Count2"
+b:=STRINGCOUNT($content:,"cancer") sort:b-descending add-column:c
+c-label:="column c " c:=STRINGCOUNT($content:,"methylene blue")
+sort:c-descending add-column:d d-label:="combo" d:=a:+5*c:
+sort:d-descending</span><br style="font-style: italic;">
+<span style="font-style: italic;">
+the "chat" seen at the beginning of the below query will filter out
+files that dont have "chat" in the folder name (when menu selection
+"search" has folders selected) or filename. TIP: Use "!chat" to invert.</span><br>
+
+<br>
+
+<img src="file:///C:/AppData/Local/Temp/moz-screenshot-2.jpg" alt=""><br>
+
+4. Send to AI and request it sort by theoretical efficacy.<br>
+
+5. Redo with another AI to confirm.<br>
+
+6. Compare reports.<br>
+
+7. Ask it the following question (modify for your case):<br>
+Discuss
+the 20 different herbs used to (regenerate cartilage), and for
+each one discuss the mechanism of action and the scholarly studies and
+clinical results as well as the dosage and the schedule of dosing. Is
+it better to dose every other day, every day, or perhaps three or four
+days a month? after you discuss all that , discuss which herbs might be
+kept onhand incase any unwanted reactions occur without going into the
+science of why it is needed including trouble sleeping.&nbsp; Spell out any confusing herbal substances for
+those attempting to write these substances down.&nbsp; Then create 4
+sets of these
+herbs with a schedule to regenerate cartilage that include short cold
+turkey periods to give the liver a break.&nbsp; Then, after the above
+is complete, consider 4 cases where elderly people
+currently being prescribed a combination of two dangerous synthetic
+drugs,&nbsp; detail only the regenerative herbs that would fit into
+each of these profiles, specify if a third class of drugs could also be
+accommodated by each compound or recipe you create for people on
+multiple prescriptions.<br>
+
+<br>
+
+After you have created two or more herbal formulas for different
+ongoing ailments, ask AI to examine all the chemical pathways and
+reacations occuring in each and to create a unique recipe that combines
+all these organic chemistry pathways and reactions. (experimental,
+still evaluating and refining this process.&nbsp; I'm looking at
+https://github.com/ZENGJingqi/GraphAI-for-TCM, which seems capable of
+this but is impossible to install.&nbsp; Need help with this, Python
+libraries wizard needed, conflicting versions, please advise.) I was able to create <a href="file:///C:/gregs_Stuff/Los_Angeles_Harbor_Handyman/Los_Angeles_Harbor_Handyman/ai_to_google/index.html#Rheumatoid_arthritus_">a GraphAI-for-TCM graph for Rheumatoid arthritus seen below</a>
+  
+
+</body></html>
